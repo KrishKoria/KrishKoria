@@ -104,4 +104,5 @@ Plus Databricks, Unity Catalog, Delta Lake, PySpark, MLflow, LangGraph / LangCha
   <img alt="GitHub stats" height="150" src="https://github-stats-extended.vercel.app/api?username=KrishKoria&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical">
 </picture>
 </p>
+
 If you're hiring for agents, evals or LLM platform work, [email me](mailto:krishkoria2004@gmail.com) or [book a call](https://cal.com/krishkoria).
