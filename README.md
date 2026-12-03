@@ -100,9 +100,8 @@ Plus Databricks, Unity Catalog, Delta Lake, PySpark, MLflow, LangGraph / LangCha
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sooty-phi.vercel.app/api?username=KrishKoria&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0905&title_color=e8a33d&text_color=f4efe1&icon_color=e8a33d">
-  <img alt="GitHub stats" height="150" src="https://github-readme-stats-sooty-phi.vercel.app/api?username=KrishKoria&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=fefcf4&title_color=b8741a&text_color=1b1914&icon_color=b8741a">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=KrishKoria&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical">
+  <img alt="GitHub stats" height="150" src="https://github-stats-extended.vercel.app/api?username=KrishKoria&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical">
 </picture>
 </p>
-
 If you're hiring for agents, evals or LLM platform work, [email me](mailto:krishkoria2004@gmail.com) or [book a call](https://cal.com/krishkoria).
