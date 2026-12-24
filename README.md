@@ -1,108 +1,50 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Krish Koria, AI Engineer. I build LLM agents, and the evaluation and tracing that tell you when to trust them." src="./assets/banner-light.svg" width="100%">
+  <img alt="Krish Koria, software engineer in India. I build agents, web apps, audio models and data pipelines." src="./assets/banner-light.svg" width="100%">
 </picture>
 
-<p>
-  <a href="https://www.krishkoria.com"><img src="https://img.shields.io/badge/krishkoria.com-1b1914?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/krishkoria"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:krishkoria2004@gmail.com"><img src="https://img.shields.io/badge/Email-b8741a?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://cal.com/krishkoria"><img src="https://img.shields.io/badge/Book_a_call-1b1914?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call"></a>
-</p>
+**[krishkoria.com](https://www.krishkoria.com)** · [LinkedIn](https://www.linkedin.com/in/krishkoria) · [Email](mailto:krishkoria2004@gmail.com) · [Book a call](https://cal.com/krishkoria)
 
-**Open to AI engineering roles** (India or remote). I like the part of AI work most teams skip: measuring whether the agent is actually right, and making that check cheap enough to run every day.
+Hi, I'm Krish. I like working out why something breaks, then fixing it so it stays fixed. That habit has taken me through a Discord client in Rust, a WhatsApp platform in Go, and a pipeline that checks whether an AI agent's answers are right.
 
-## What I've shipped at work
+I finished my B.Tech at IIIT Pune in 2026 and spent most of that year as an AI engineer at Abacus Insights. I'm looking for my next team, in India or remote.
 
-**AI Engineer, [Abacus Insights](https://www.abacusinsights.com)** · Feb – Oct 2026 · healthcare payment integrity
+## How I work
 
-- **AI governance pipeline.** Scores an NL2SQL agent on syntax, hallucination and groundedness across 1,000+ questions for about $0.30 per 100. Generates up to 10 variations per seed question, traces every run in MLflow and serves results through FastAPI.
-- **Three-model judge council.** Claude Sonnet, GPT and Gemini vote on whether the generated SQL answers the question. I traced false failures to truncated evidence, removed it, and measured groundedness went from 87% to 97%.
-- **Config-as-code CLI.** Promotes agent configurations across 10 environments from one YAML manifest, in parallel, with versioned and logged applies. Promotion went from hours to seconds.
-- **As an intern:** RxNorm ingestion with checksum verification that triggers PySpark jobs on Databricks, and the RAG layer of a fraud-detection platform (Llama 3.3 70B, vector DB, XGBoost).
+- **I find the cause before I change the code.** Some WhatsApp templates showed as pending after Meta had already rejected them. Meta's reply included the real status, and the app never read it. [My fix](https://github.com/shridarpatil/whatomate/pull/668) reads it.
+- **I start with a failing test.** If I haven't seen it fail on the old code, I can't say my change fixed anything.
+- **I measure, then decide.** My webhook service accepted 6,796 of 18,000 events in a load test. I changed how it writes to SQLite and ran the same test again. [It accepted all 18,000](https://github.com/KrishKoria/Webhook-Delivery-Service/pull/5).
+- **I stay until review is done.** [One upload fix](https://github.com/ViceVerse-cz/Serein/pull/1551) took six commits, because reviewers found cases I had missed.
+- **I write down my decisions.** [My pull requests](https://github.com/ViceVerse-cz/Serein/pull/1615) say what I chose, why, and what I left alone, so the next person doesn't have to guess.
 
-**Software Engineering Intern, [Dobr.AI](https://dobr.ai)** · Aug – Oct 2025
+## Open source
 
-- Built live interview recording with WebRTC and chunked S3 uploads, so reviewers could watch right after a session and dropped connections kept partial recordings. Cut video storage by 30%.
+I started with one test for pandas. Most of my fixes since then are in Serein, because it's the Discord client I use.
 
-<sub>That work lives in private repos, which is why my public graph goes quiet mid-2026.</sub>
+| Project | What I did | Merged |
+| :-- | :-- | :-- |
+| **[Serein](https://github.com/ViceVerse-cz/Serein)**<br>Native Discord client, Rust | [Poll voter lists](https://github.com/ViceVerse-cz/Serein/pull/1601), [timed Do Not Disturb](https://github.com/ViceVerse-cz/Serein/pull/1439), [animated AVIF](https://github.com/ViceVerse-cz/Serein/pull/1509), and [uploads that survive a channel switch](https://github.com/ViceVerse-cz/Serein/pull/1551) | [![Merged PRs in Serein](https://img.shields.io/github/issues-search?query=repo%3AViceVerse-cz%2FSerein%20author%3AKrishKoria%20is%3Apr%20is%3Amerged&label=PRs&style=flat-square&color=2f6b52)](https://github.com/ViceVerse-cz/Serein/pulls?q=is%3Apr+is%3Amerged+author%3AKrishKoria) |
+| **[whatomate](https://github.com/shridarpatil/whatomate)**<br>WhatsApp Business platform, Go and Vue | [Stored the template status Meta returns](https://github.com/shridarpatil/whatomate/pull/668) and [kept ad referrals on incoming messages](https://github.com/shridarpatil/whatomate/pull/669) | [![Merged PRs in whatomate](https://img.shields.io/github/issues-search?query=repo%3Ashridarpatil%2Fwhatomate%20author%3AKrishKoria%20is%3Apr%20is%3Amerged&label=PRs&style=flat-square&color=2f6b52)](https://github.com/shridarpatil/whatomate/pulls?q=is%3Apr+is%3Amerged+author%3AKrishKoria) |
+| **[pandas](https://github.com/pandas-dev/pandas)**<br>Data analysis, Python | [Regression test for `value_counts` with `pd.NA`](https://github.com/pandas-dev/pandas/pull/72158) | [![Merged PRs in pandas](https://img.shields.io/github/issues-search?query=repo%3Apandas-dev%2Fpandas%20author%3AKrishKoria%20is%3Apr%20is%3Amerged&label=PRs&style=flat-square&color=2f6b52)](https://github.com/pandas-dev/pandas/pulls?q=is%3Apr+is%3Amerged+author%3AKrishKoria) |
 
 ## Things I've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **[AutoWeave](https://github.com/KrishKoria/AutoWeave)** is a drag-and-drop workflow builder with AI steps, webhook triggers and live run status. [Try it](https://auto-weave.vercel.app/) or read the [case study](https://www.krishkoria.com/work/autoweave).
+- **[HarmonyAI](https://github.com/KrishKoria/HarmonyAI)** turns text into music, with ACE-Step, Qwen2-7B and SDXL-Turbo on serverless GPUs. [Try it](https://harmony-ai-ten.vercel.app/) or read the [case study](https://www.krishkoria.com/work/harmonyai).
+- **[Meet.AI](https://github.com/KrishKoria/Meet.AI)** puts an AI agent in your video call, then gives you a summary and a transcript you can question. [Try it](https://meet-ai-three-alpha.vercel.app/) or read the [case study](https://www.krishkoria.com/work/meet-ai).
+- **[Axiom](https://github.com/KrishKoria/Axiom)** is a browser IDE where you code with Claude, with live preview, a terminal and GitHub sync. [Try it](https://axiom-green-alpha.vercel.app).
+- **[What's This Sound?](https://github.com/KrishKoria/WhatsThisSound)** classifies audio with a CNN I trained, and shows you what each layer saw. [Try it](https://whats-this-sound.vercel.app/).
+- **[Webhook Delivery Service](https://github.com/KrishKoria/Webhook-Delivery-Service)** is a Go service that checks HMAC signatures and retries failed deliveries with backoff. [Try it](https://webhook-delivery-110005729669.us-central1.run.app).
+- **[Metroidvania](https://github.com/KrishKoria/Metroidvania)** is a Godot 4 platformer I make for fun.
 
-### [AutoWeave](https://github.com/KrishKoria/AutoWeave)
+## Where I've worked
 
-Drag-and-drop workflow automation with AI steps (OpenAI, Anthropic, Gemini), webhook and HTTP triggers, and live execution status.
+**AI Engineer, [Abacus Insights](https://www.abacusinsights.com)**, Feb to Oct 2026. I built the pipeline that scores an NL2SQL agent over 1,000+ questions for about $0.30 per 100, and a CLI that promotes agent configs across 10 environments in seconds instead of hours. As an intern I built RxNorm ingestion on Databricks.
 
-`Next.js` `TypeScript` `Tailwind`
+**Software Engineering Intern, [Dobr.AI](https://dobr.ai)**, Aug to Oct 2025. I built live interview recording with WebRTC and chunked S3 uploads, so a dropped connection kept the partial recording.
 
-[Live](https://auto-weave.vercel.app/) · [Case study](https://www.krishkoria.com/work/autoweave)
+At IIIT Pune I was Technical Head of the robotics club, where I led 20+ members and helped run workshops for 100+ students. I was also 2nd runner-up at Odoo Hackathon 2025, out of 19,000+ participants.
 
-</td>
-<td width="50%" valign="top">
+I work in Python, TypeScript and Go, mostly with FastAPI, Next.js, PostgreSQL, PyTorch, Databricks, Docker and AWS. I'm also contributing in Rust.
 
-### [Axiom](https://github.com/KrishKoria/Axiom)
-
-A browser IDE where you build with Claude: conversational coding, inline suggestions, live preview, an integrated terminal and GitHub sync.
-
-`Next.js` `TypeScript` `Claude API`
-
-[Repo](https://github.com/KrishKoria/Axiom)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Meet.AI](https://github.com/KrishKoria/Meet.AI)
-
-Video calls with an AI agent in the room. Live transcription during the call, then summaries and a searchable transcript you can chat with.
-
-`Next.js` `Stream Video SDK` `TypeScript`
-
-[Live](https://meet-ai-three-alpha.vercel.app/) · [Case study](https://www.krishkoria.com/work/meet-ai)
-
-</td>
-<td width="50%" valign="top">
-
-### [HarmonyAI](https://github.com/KrishKoria/HarmonyAI)
-
-Text-to-music generation with ACE-Step, Qwen2-7B and SDXL-Turbo running on serverless GPUs.
-
-`Next.js` `FastAPI` `PostgreSQL` `AWS S3`
-
-[Live](https://harmony-ai-ten.vercel.app/) · [Case study](https://www.krishkoria.com/work/harmonyai)
-
-</td>
-</tr>
-</table>
-
-**Also:**
-[Webhook Delivery Service](https://github.com/KrishKoria/Webhook-Delivery-Service) (Go, Gin, Redis: HMAC-verified ingestion, async retries, dead-letter queue) ·
-[What's This Sound?](https://whats-this-sound.vercel.app/) (CNN audio classifier with visualizations) ·
-[Metroidvania](https://github.com/KrishKoria/Metroidvania) (a Godot 4 platformer, for fun)
-
-## Stack
-
-<img src="https://skillicons.dev/icons?i=py,ts,go,cpp,pytorch,tensorflow,sklearn,fastapi,nextjs,react,nodejs,postgres,docker,aws,gcp,githubactions&perline=8" alt="Python, TypeScript, Go, C++, PyTorch, TensorFlow, scikit-learn, FastAPI, Next.js, React, Node.js, PostgreSQL, Docker, AWS, GCP, GitHub Actions">
-
-Plus Databricks, Unity Catalog, Delta Lake, PySpark, MLflow, LangGraph / LangChain and WebRTC.
-
-## Outside work
-
-- 2nd runner-up, Odoo Hackathon 2025, out of 19,000+ participants
-- Finalist, Brain it On 2.0 (national hackathon), 2024
-- Technical Head, R.O.F.I.E.S Robotics Club, IIIT Pune: led 20+ members, ran 10+ workshops for 100+ students
-- B.Tech in Computer Science, [IIIT Pune](https://www.iiitp.ac.in/), 2022 – 2026
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=KrishKoria&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical">
-  <img alt="GitHub stats" height="150" src="https://github-stats-extended.vercel.app/api?username=KrishKoria&rank_icon=github&show_icons=true&include_all_commits=true&theme=radical">
-</picture>
-</p>
-
-If you're hiring for agents, evals or LLM platform work, [email me](mailto:krishkoria2004@gmail.com) or [book a call](https://cal.com/krishkoria).
+If you're hiring, or you have a bug nobody can explain, [email me](mailto:krishkoria2004@gmail.com) or [book a call](https://cal.com/krishkoria).
